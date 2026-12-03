@@ -8,13 +8,15 @@
 
 ## 为什么要有这个仓库
 
-BIOS/UEFI 很少在学校里被系统讲授，市面上可跟练的教程也很少。这里会从开机过程的心智模型开始，一步步往下写，而不是先堆环境安装。
+BIOS/UEFI 很少在学校里被系统讲授，市面上可跟练的教程也很少。本系列从 CPU 复位之后做什么开始，不从环境搭建开始。
 
-## 计划中的第一组教程
+## 《开机时到底发生了什么》
 
-《开机时到底发生了什么》——用 SEC / PEI / DXE / BDS 讲清启动阶段，第一课不从搭环境开始。
+用 SEC / PEI / DXE / BDS 讲清启动路径。第 1 课不需要实验环境。
 
-教程内容仍在准备，欢迎先 Watch 或 Star，后续按仓库更新跟练。
+- [第 1 课　按下复位之后，CPU 先去哪儿？](docs/what-happens-at-boot/01-where-does-the-cpu-go-after-reset.md)
+
+后续课程仍在撰写。
 
 相关的 AI Agent skills 与 playbooks 在 [firmware-skills](https://github.com/bootstratum/firmware-skills)。
 

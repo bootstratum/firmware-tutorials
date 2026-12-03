@@ -1027,19 +1027,6 @@ MdeModulePkg/Core/Dxe/DxeMain/DxeMain.c
 
 源码行号可能随版本变化，因此建议根据函数名称进行查找。
 
-### 四、进一步学习的资料
-
-如果学完本系列后，希望继续学习 UEFI 应用开发、UEFI 驱动开发以及 Option ROM 开发，可以参考：
-
-- 罗冰（luobing4365）的[「UEFI开发探索」](https://blog.csdn.net/luobing4365/category_1360187.html)
-- 书《UEFI编程实践》
-
-如果希望从实际计算机启动现象和固件工作原理的角度进一步看一看，也可以参考：
-
-- 老狼的知乎专栏[《UEFI和BIOS探秘》](https://zhuanlan.zhihu.com/UEFIBlog)
-
-以上资料可以作为后续延伸阅读。本课程主要围绕 UEFI、PI 规范和 EDK2 实现展开，不直接转述上述资料的正文内容。不要把这位老狼，和 B 站做装系统、GHOST 教程的「UB老狼」当成同一个人。
-
 ---
 
 本文档采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可协议。
